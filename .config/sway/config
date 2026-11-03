@@ -77,7 +77,7 @@ exec swaync
 exec --no-startup-id /usr/lib/pam_kwallet_init
 
 # Login to gnome keyring
-exec --no-startup-id gnome-keyring-daemon --start --components=pkcs11,secrets,ssh,gpg
+exec --no-startup-id "gnome-keyring-daemon --start --components=pkcs11,secrets,ssh,gpg"
 
 # Rebuild KDE system config cache
 exec_always XDG_MENU_PREFIX=arch- kbuildsycoca6
@@ -94,7 +94,7 @@ bindsym $mod+l exec $lock
 # This will lock the screen after 180 seconds of inactivity, then turn off
 # the displays after another 180 seconds, and turn the screens back on when
 # resumed. It will also lock the screen before the computer goes to sleep.
-exec_always pkill swayidle; swayidle -w \
+exec_always pkill -x swayidle || true && swayidle -w \
     timeout 180 $lock \
     timeout 180 'swaymsg "output * power off"' \
     resume 'echo active > /tmp/teams-for-linux-idle-state-$USER && swaymsg "output * power on"' \

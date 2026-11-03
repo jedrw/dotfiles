@@ -25,3 +25,6 @@ fi
 if [ -d "$HOME/.local/bin" ] ; then
     PATH="$HOME/.local/bin:$PATH"
 fi
+
+# mise shims for non-interactive/GUI-launched programs
+export PATH="$HOME/.local/share/mise/shims:$PATH"

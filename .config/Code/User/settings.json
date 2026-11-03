@@ -12,11 +12,6 @@
   "[go]": {
     "editor.defaultFormatter": "golang.go"
   },
-  "[scala]": {
-    "editor.codeActionsOnSave": {
-      "source.organizeImports": "never"
-    }
-  },
   "go.toolsManagement.autoUpdate": true,
   "terminal.integrated.fontSize": 18,
   "search.useReplacePreview": false,
@@ -45,8 +40,8 @@
   "files.insertFinalNewline": true,
   "files.trimFinalNewlines": true,
   "files.watcherExclude": {
-    "**/.bloop": true,
-    "**/.metals": true
+    "**/.bloop/**": true,
+    "**/.metals/**/*.{java,scala}": true
   },
   "editor.codeActionsOnSave": {
     "source.organizeImports": "explicit",
@@ -60,7 +55,6 @@
   },
   "github.copilot.nextEditSuggestions.enabled": true,
   "chat.viewSessions.enabled": false,
-  "js/ts.preferences.quoteStyle": "double",
   "yaml.format.singleQuote": false,
   "gitlens.codeLens.enabled": false,
   "workbench.colorTheme": "Dark Modern",
