@@ -73,6 +73,7 @@ source_if_exists $HOME/.bash_config/.bash_php
 source_if_exists $HOME/.bash_config/.bash_pulumi
 source_if_exists $HOME/.bash_config/.bash_python
 source_if_exists $HOME/.bash_config/.bash_rust
+source_if_exists $HOME/.bash_config/.bash_screen
 source_if_exists $HOME/.bash_config/.bash_tmux
 source_if_exists $HOME/.bash_config/.bash_venv
 source_if_exists $HOME/.bash_config/.bash_wayland

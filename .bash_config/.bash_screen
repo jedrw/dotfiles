@@ -1,0 +1,5 @@
+function sssh {
+    ssh -t "$1" "screen -x $USER || screen -S $USER" || echo "---
+screen is not installed on target host: $1, falling back to plain ssh
+---" && ssh "$1";
+}
