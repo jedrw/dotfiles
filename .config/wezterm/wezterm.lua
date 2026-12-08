@@ -3,6 +3,7 @@ local config = wezterm.config_builder()
 
 require('appearance').apply_to_config(config)
 require('keys').apply_to_config(config)
+require('sway').apply_to_config(config)
 
 -- Maximise the window on startup
 wezterm.on('gui-startup', function()

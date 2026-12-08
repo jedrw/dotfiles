@@ -154,6 +154,14 @@ function module.apply_to_config(config)
                             -- Else create a new tab for project with cwd of project path
                             local tab, _, _ = window:mux_window():spawn_tab { cwd = path }
                             tab:set_title(project)
+
+                            local cmd = string.format(
+                                'for_window [title="%s.*Visual Studio Code"] move container to workspace "%s"; exec code "%s"',
+                                project, project, path
+                            )
+                            wezterm.run_child_process({ 'swaymsg', cmd })
+                            cmd = string.format('workspace %s; [app_id="dropdownddterm_id"] move container to workspace current; [app_id="dropdownddterm_id"] focus', project)
+                            wezterm.run_child_process({ 'swaymsg', cmd })
                         end),
                     },
                     pane
