@@ -31,7 +31,7 @@ function module.apply_to_config(config)
     for _, ws in ipairs(workspaces) do
       if ws.name == target and not ws.focused then
         local cmd = string.format(
-          'workspace "%s"; [app_id="dropdownddterm_id"] move container to workspace current; [app_id="dropdownddterm_id"] focus',
+          'workspace "%s"; [app_id="dropdown"] move container to workspace current; [app_id="dropdown"] focus',
           target
         )
         wezterm.run_child_process({ 'swaymsg', cmd })

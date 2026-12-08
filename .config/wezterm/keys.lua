@@ -160,7 +160,7 @@ function module.apply_to_config(config)
                                 project, project, path
                             )
                             wezterm.run_child_process({ 'swaymsg', cmd })
-                            cmd = string.format('workspace %s; [app_id="dropdownddterm_id"] move container to workspace current; [app_id="dropdownddterm_id"] focus', project)
+                            cmd = string.format('workspace %s; [app_id="dropdown"] move container to workspace current; [app_id="dropdown"] focus', project)
                             wezterm.run_child_process({ 'swaymsg', cmd })
                         end),
                     },
