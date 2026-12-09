@@ -239,8 +239,8 @@ bindsym Ctrl+grave exec swaymsg '[app_id="$ddterm_id"] scratchpad show' \
     # We just use 1-10 as the default.
 
     # Cycle through workspaces
-    bindsym $mod+Ctrl+Left workspace prev
-    bindsym $mod+Ctrl+Right workspace next
+    bindsym $mod+Ctrl+Left workspace prev_on_output
+    bindsym $mod+Ctrl+Right workspace next_on_output
 
     bindsym XF86Calculator exec gnome-calculator
 
