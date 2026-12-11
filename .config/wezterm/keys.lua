@@ -156,7 +156,7 @@ function module.apply_to_config(config)
                             tab:set_title(project)
 
                             local cmd = string.format(
-                                'for_window [title="%s.*Visual Studio Code"] move container to workspace "%s"; exec code "%s"',
+                                'for_window [title="(^| )%s - Visual Studio Code$"] move container to workspace "%s"; exec code "%s"',
                                 project, project, path
                             )
                             wezterm.run_child_process({ 'swaymsg', cmd })
